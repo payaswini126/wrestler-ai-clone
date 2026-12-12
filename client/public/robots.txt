@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://wrestler-ai-clone.vercel.app/sitemap.xml
