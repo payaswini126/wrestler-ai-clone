@@ -33,8 +33,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 .btn--sm{padding:7px 13px;font-size:.88rem;box-shadow:2px 2px 0 var(--ink)}
 .btn--block{width:100%}
 .btn--ink{background:var(--ink);color:var(--bg)}
-.btn--lime{background:var(--lime)}
-.btn--sun{background:var(--sun)}
+.btn--lime{background:var(--lime);color:var(--ink)}
+.btn--sun{background:var(--sun);color:var(--ink)}
 .btn--ghost{background:transparent}
 .btn--ghost-dark{background:transparent;color:var(--bg);border-color:var(--bg);box-shadow:3px 3px 0 var(--lime)}
 .btn--ghost-dark:hover{box-shadow:5px 5px 0 var(--lime)}
